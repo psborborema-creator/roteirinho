@@ -1,12 +1,12 @@
-# Coleta recorrente — 2026-11-29T20:42:09.861968+00:00
+# Coleta recorrente — 2026-12-01T02:39:19.859375+00:00
 
 Nenhum evento publicado. Lote R2 preservado.
 
-{'novos': 23, 'reencontrados': 37, 'duplicatas_na_coleta': 0, 'expirados_novos': 32, 'total': 634, 'preservados': 611, 'pendentes_aprovacao': 73, 'expirados_total': 561}
+{'novos': 24, 'reencontrados': 33, 'duplicatas_na_coleta': 0, 'expirados_novos': 31, 'total': 658, 'preservados': 634, 'pendentes_aprovacao': 66, 'expirados_total': 592}
 
 | Fonte | Páginas legíveis | Extraídos | Falhas | Estado |
 |---|---:|---:|---:|---|
-| clubinho | 15 | 54 | 0 | ok |
+| clubinho | 13 | 51 | 0 | ok |
 | pequenos | 7 | 0 | 3 | parcial |
 | eco | 1 | 3 | 0 | ok |
 | ccbb | 2 | 3 | 0 | ok |
