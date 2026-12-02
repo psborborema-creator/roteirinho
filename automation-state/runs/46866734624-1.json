@@ -1,0 +1,475 @@
+{
+  "executado_em": "2026-12-02T10:59:49.443883+00:00",
+  "github_run_id": "46866734624",
+  "fontes": [
+    {
+      "fonte": "clubinho",
+      "url": "https://clubinhodeofertas.com.br/rio-de-janeiro",
+      "paginas": [
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro",
+          "http": 200,
+          "sha256": "77f38c6757281f27cc4c89767a40e15cd5db95ef5ff3fad7e18f096d9885531b",
+          "verificado_em": "2026-12-02T10:59:49.918130+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/patrulhinha-de-natal-3738",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/patrulhinha-de-natal-3738",
+          "http": 200,
+          "sha256": "c2b3c74e9304ec0e69fb700c6e7d6253651a0a552869d867c2d37377cfb91c2e",
+          "verificado_em": "2026-12-02T10:59:50.829443+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/um-natal-congelante-o-musical-ao-vivo-3683",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/um-natal-congelante-o-musical-ao-vivo-3683",
+          "http": 200,
+          "sha256": "82606670e9335c7a61067aafd8b8246c886b095964b1908319310439c24d1697",
+          "verificado_em": "2026-12-02T10:59:51.206378+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/frozen-e-o-natal-magico-de-olaf-4270",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/frozen-e-o-natal-magico-de-olaf-4270",
+          "http": 200,
+          "sha256": "fb17c40ea645b2a90198666f4b48340034330d9cbafd08209d7c77ef082e4fad",
+          "verificado_em": "2026-12-02T10:59:52.739975+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/natal-magico-na-casa-da-gabby-4250",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/natal-magico-na-casa-da-gabby-4250",
+          "http": 200,
+          "sha256": "36c2d8eb6d0fc2cda696afdbb7c267b32870de97cd776d2d413b75f2604af83d",
+          "verificado_em": "2026-12-02T10:59:53.583051+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/escola-do-rock-4245",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/escola-do-rock-4245",
+          "http": 200,
+          "sha256": "bf5dd6117a4fa53be0fe6dd2005cf6ac8795fb8a27c74398dff435f4a159f349",
+          "verificado_em": "2026-12-02T10:59:54.810489+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/patrulhinha-de-natal-4248",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/patrulhinha-de-natal-4248",
+          "http": 200,
+          "sha256": "1307360c2cf8b26906f89769446c3714b7c1b445915dae84303968c226ae2b35",
+          "verificado_em": "2026-12-02T10:59:55.342769+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/natal-magico-na-casa-da-gabby-4259",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/natal-magico-na-casa-da-gabby-4259",
+          "http": 200,
+          "sha256": "4e5649a16c23f70f843c1dda3132707ff419f43a708bf298f4caaa6e1bb1f298",
+          "verificado_em": "2026-12-02T10:59:55.712093+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/o-grinch-uma-historia-de-natal-3010",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/o-grinch-uma-historia-de-natal-3010",
+          "http": 200,
+          "sha256": "d5771ebbfd8b6eae2f51fd73a2d134969bd2c7acb259350e61594ac2f63bfbf6",
+          "verificado_em": "2026-12-02T10:59:56.259514+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/os-tres-porquinhos-em-busca-do-papai-noel-3737",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/os-tres-porquinhos-em-busca-do-papai-noel-3737",
+          "http": 200,
+          "sha256": "7b5c40a717f9c8cd683afd9c3f4d9bfa6a4ab4ec60d4d2e9333999975a6c01b3",
+          "verificado_em": "2026-12-02T10:59:58.096505+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/natal-do-bita-4275",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/natal-do-bita-4275",
+          "http": 200,
+          "sha256": "aebf3ed54bf9ff780125d755c53d8569c495bdfe193bd96755899ccc523b3dd6",
+          "verificado_em": "2026-12-02T10:59:59.548975+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/os-saltimbancos-no-ritmo-do-natal-4263",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/os-saltimbancos-no-ritmo-do-natal-4263",
+          "http": 200,
+          "sha256": "7fb9a44fd2155c80d63811b33d1f9869a22c1b926b38e8fde6d483cccaf288ac",
+          "verificado_em": "2026-12-02T11:00:01.210333+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/o-natal-magico-do-mickey-2530",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/o-natal-magico-do-mickey-2530",
+          "http": 200,
+          "sha256": "126ef899be79ce85a4d4d1c9ab0811cd5d443cb32ad85027f60f2aea030d096c",
+          "verificado_em": "2026-12-02T11:00:02.757952+00:00"
+        }
+      ],
+      "tentativas": [
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro",
+          "http": 200,
+          "sha256": "77f38c6757281f27cc4c89767a40e15cd5db95ef5ff3fad7e18f096d9885531b",
+          "verificado_em": "2026-12-02T10:59:49.918130+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/patrulhinha-de-natal-3738",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/patrulhinha-de-natal-3738",
+          "http": 200,
+          "sha256": "c2b3c74e9304ec0e69fb700c6e7d6253651a0a552869d867c2d37377cfb91c2e",
+          "verificado_em": "2026-12-02T10:59:50.829443+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/um-natal-congelante-o-musical-ao-vivo-3683",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/um-natal-congelante-o-musical-ao-vivo-3683",
+          "http": 200,
+          "sha256": "82606670e9335c7a61067aafd8b8246c886b095964b1908319310439c24d1697",
+          "verificado_em": "2026-12-02T10:59:51.206378+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/frozen-e-o-natal-magico-de-olaf-4270",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/frozen-e-o-natal-magico-de-olaf-4270",
+          "http": 200,
+          "sha256": "fb17c40ea645b2a90198666f4b48340034330d9cbafd08209d7c77ef082e4fad",
+          "verificado_em": "2026-12-02T10:59:52.739975+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/natal-magico-na-casa-da-gabby-4250",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/natal-magico-na-casa-da-gabby-4250",
+          "http": 200,
+          "sha256": "36c2d8eb6d0fc2cda696afdbb7c267b32870de97cd776d2d413b75f2604af83d",
+          "verificado_em": "2026-12-02T10:59:53.583051+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/escola-do-rock-4245",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/escola-do-rock-4245",
+          "http": 200,
+          "sha256": "bf5dd6117a4fa53be0fe6dd2005cf6ac8795fb8a27c74398dff435f4a159f349",
+          "verificado_em": "2026-12-02T10:59:54.810489+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/patrulhinha-de-natal-4248",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/patrulhinha-de-natal-4248",
+          "http": 200,
+          "sha256": "1307360c2cf8b26906f89769446c3714b7c1b445915dae84303968c226ae2b35",
+          "verificado_em": "2026-12-02T10:59:55.342769+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/natal-magico-na-casa-da-gabby-4259",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/natal-magico-na-casa-da-gabby-4259",
+          "http": 200,
+          "sha256": "4e5649a16c23f70f843c1dda3132707ff419f43a708bf298f4caaa6e1bb1f298",
+          "verificado_em": "2026-12-02T10:59:55.712093+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/o-grinch-uma-historia-de-natal-3010",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/o-grinch-uma-historia-de-natal-3010",
+          "http": 200,
+          "sha256": "d5771ebbfd8b6eae2f51fd73a2d134969bd2c7acb259350e61594ac2f63bfbf6",
+          "verificado_em": "2026-12-02T10:59:56.259514+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/os-tres-porquinhos-em-busca-do-papai-noel-3737",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/os-tres-porquinhos-em-busca-do-papai-noel-3737",
+          "http": 200,
+          "sha256": "7b5c40a717f9c8cd683afd9c3f4d9bfa6a4ab4ec60d4d2e9333999975a6c01b3",
+          "verificado_em": "2026-12-02T10:59:58.096505+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/natal-do-bita-4275",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/natal-do-bita-4275",
+          "http": 200,
+          "sha256": "aebf3ed54bf9ff780125d755c53d8569c495bdfe193bd96755899ccc523b3dd6",
+          "verificado_em": "2026-12-02T10:59:59.548975+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/os-saltimbancos-no-ritmo-do-natal-4263",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/os-saltimbancos-no-ritmo-do-natal-4263",
+          "http": 200,
+          "sha256": "7fb9a44fd2155c80d63811b33d1f9869a22c1b926b38e8fde6d483cccaf288ac",
+          "verificado_em": "2026-12-02T11:00:01.210333+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/o-natal-magico-do-mickey-2530",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/o-natal-magico-do-mickey-2530",
+          "http": 200,
+          "sha256": "126ef899be79ce85a4d4d1c9ab0811cd5d443cb32ad85027f60f2aea030d096c",
+          "verificado_em": "2026-12-02T11:00:02.757952+00:00"
+        }
+      ],
+      "erros": [],
+      "extraidos": 52,
+      "status": "ok"
+    },
+    {
+      "fonte": "pequenos",
+      "url": "https://pequenosnorio.com.br/",
+      "paginas": [
+        {
+          "url": "https://pequenosnorio.com.br/",
+          "url_final": "https://pequenosnorio.com.br/",
+          "http": 200,
+          "sha256": "ad4df54f899822f18b78980f28ae8926601d4ae6d751ef197d3ba8d5a00c067d",
+          "verificado_em": "2026-12-02T10:59:51.395528+00:00"
+        },
+        {
+          "url": "https://pequenosnorio.com.br/programacao-infantil-de-dezembro-de-2026-no-rio-de-janeiro/",
+          "url_final": "https://pequenosnorio.com.br/programacao-infantil-de-dezembro-de-2026-no-rio-de-janeiro/",
+          "http": 200,
+          "sha256": "81b0f9960d1ffe5c135405d94bde8cefb7061b71ea0d49fc15338356251224f7",
+          "verificado_em": "2026-12-02T10:59:53.493909+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/patati-patata-circo-show-196",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/patati-patata-circo-show-196",
+          "http": 200,
+          "sha256": "43222e7ac6a1779b4e73bec080b2d0220bb25fbfc4c7bf90c79c25bc0a7daf1d",
+          "verificado_em": "2026-12-02T10:59:53.995562+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/a-fantastica-fabrica-de-chocolate-4266",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/a-fantastica-fabrica-de-chocolate-4266",
+          "http": 200,
+          "sha256": "e432f91e10b21d1f1be739517f0f70a6fcc6afb8e7530485c285ea2c74d0481a",
+          "verificado_em": "2026-12-02T10:59:55.210915+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/patrulhinha-de-natal-3738",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/patrulhinha-de-natal-3738",
+          "http": 200,
+          "sha256": "b9b4ec18ff888585ef7bdffdb55515a7abf885fc6f2d11600001c8a38e38169d",
+          "verificado_em": "2026-12-02T10:59:56.078612+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/um-natal-congelante-o-musical-ao-vivo-3683",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/um-natal-congelante-o-musical-ao-vivo-3683",
+          "http": 200,
+          "sha256": "6ea2c1ad25a6d6fbeedfdcc5af93317fe436fe4601af5b56c10fa58ab9b7b171",
+          "verificado_em": "2026-12-02T10:59:56.475672+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/frozen-e-o-natal-magico-de-olaf-4270",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/frozen-e-o-natal-magico-de-olaf-4270",
+          "http": 200,
+          "sha256": "afc6de9beb70fbf2b34245648e9cb01b37ca5e7f2c06f9290c3e3a09047674ea",
+          "verificado_em": "2026-12-02T10:59:57.741963+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/natal-magico-na-casa-da-gabby-4250",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/natal-magico-na-casa-da-gabby-4250",
+          "http": 200,
+          "sha256": "6e5268dc17944bcbbc39d58b29ff7396adc6c8faa95becda2886c9a947737320",
+          "verificado_em": "2026-12-02T10:59:58.659880+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/escola-do-rock-4245",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/escola-do-rock-4245",
+          "http": 200,
+          "sha256": "af05a42580b3f7ce6e55b5f4bba32c883fb33aba97aa8e6866d6b57b8037c46e",
+          "verificado_em": "2026-12-02T10:59:59.777842+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/dingo-beu-e-o-elfo-maluco-4290",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/dingo-beu-e-o-elfo-maluco-4290",
+          "http": 200,
+          "sha256": "0d2a8261458cb3a01e40b7bbce6b61569e5a5222a87f4863ce0e058a9ddf2609",
+          "verificado_em": "2026-12-02T11:00:01.176942+00:00"
+        }
+      ],
+      "tentativas": [
+        {
+          "url": "https://pequenosnorio.com.br/",
+          "url_final": "https://pequenosnorio.com.br/",
+          "http": 200,
+          "sha256": "ad4df54f899822f18b78980f28ae8926601d4ae6d751ef197d3ba8d5a00c067d",
+          "verificado_em": "2026-12-02T10:59:51.395528+00:00"
+        },
+        {
+          "url": "https://pequenosnorio.com.br/programacao-infantil-de-dezembro-de-2026-no-rio-de-janeiro/",
+          "url_final": "https://pequenosnorio.com.br/programacao-infantil-de-dezembro-de-2026-no-rio-de-janeiro/",
+          "http": 200,
+          "sha256": "81b0f9960d1ffe5c135405d94bde8cefb7061b71ea0d49fc15338356251224f7",
+          "verificado_em": "2026-12-02T10:59:53.493909+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/patati-patata-circo-show-196",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/patati-patata-circo-show-196",
+          "http": 200,
+          "sha256": "43222e7ac6a1779b4e73bec080b2d0220bb25fbfc4c7bf90c79c25bc0a7daf1d",
+          "verificado_em": "2026-12-02T10:59:53.995562+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/a-fantastica-fabrica-de-chocolate-4266",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/a-fantastica-fabrica-de-chocolate-4266",
+          "http": 200,
+          "sha256": "e432f91e10b21d1f1be739517f0f70a6fcc6afb8e7530485c285ea2c74d0481a",
+          "verificado_em": "2026-12-02T10:59:55.210915+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/patrulhinha-de-natal-3738",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/patrulhinha-de-natal-3738",
+          "http": 200,
+          "sha256": "b9b4ec18ff888585ef7bdffdb55515a7abf885fc6f2d11600001c8a38e38169d",
+          "verificado_em": "2026-12-02T10:59:56.078612+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/um-natal-congelante-o-musical-ao-vivo-3683",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/um-natal-congelante-o-musical-ao-vivo-3683",
+          "http": 200,
+          "sha256": "6ea2c1ad25a6d6fbeedfdcc5af93317fe436fe4601af5b56c10fa58ab9b7b171",
+          "verificado_em": "2026-12-02T10:59:56.475672+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/frozen-e-o-natal-magico-de-olaf-4270",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/frozen-e-o-natal-magico-de-olaf-4270",
+          "http": 200,
+          "sha256": "afc6de9beb70fbf2b34245648e9cb01b37ca5e7f2c06f9290c3e3a09047674ea",
+          "verificado_em": "2026-12-02T10:59:57.741963+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/natal-magico-na-casa-da-gabby-4250",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/natal-magico-na-casa-da-gabby-4250",
+          "http": 200,
+          "sha256": "6e5268dc17944bcbbc39d58b29ff7396adc6c8faa95becda2886c9a947737320",
+          "verificado_em": "2026-12-02T10:59:58.659880+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/escola-do-rock-4245",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/escola-do-rock-4245",
+          "http": 200,
+          "sha256": "af05a42580b3f7ce6e55b5f4bba32c883fb33aba97aa8e6866d6b57b8037c46e",
+          "verificado_em": "2026-12-02T10:59:59.777842+00:00"
+        },
+        {
+          "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/dingo-beu-e-o-elfo-maluco-4290",
+          "url_final": "https://clubinhodeofertas.com.br/rio-de-janeiro/dingo-beu-e-o-elfo-maluco-4290",
+          "http": 200,
+          "sha256": "0d2a8261458cb3a01e40b7bbce6b61569e5a5222a87f4863ce0e058a9ddf2609",
+          "verificado_em": "2026-12-02T11:00:01.176942+00:00"
+        }
+      ],
+      "erros": [],
+      "extraidos": 15,
+      "status": "ok"
+    },
+    {
+      "fonte": "eco",
+      "url": "https://ecovillarihappy.com.br/programacao/",
+      "paginas": [
+        {
+          "url": "https://ecovillarihappy.com.br/programacao/",
+          "url_final": "https://ecovillarihappy.com.br/programacao/",
+          "http": 200,
+          "sha256": "b880d4843058fb55155cf0b69f3f658d917d3f6dd5760e3e9ef48a2a2a9357da",
+          "verificado_em": "2026-12-02T10:59:53.500019+00:00"
+        }
+      ],
+      "tentativas": [
+        {
+          "url": "https://ecovillarihappy.com.br/programacao/",
+          "url_final": "https://ecovillarihappy.com.br/programacao/",
+          "http": 200,
+          "sha256": "b880d4843058fb55155cf0b69f3f658d917d3f6dd5760e3e9ef48a2a2a9357da",
+          "verificado_em": "2026-12-02T10:59:53.500019+00:00"
+        }
+      ],
+      "erros": [],
+      "extraidos": 3,
+      "status": "ok"
+    },
+    {
+      "fonte": "ccbb",
+      "url": "https://ccbb.com.br/rio-de-janeiro/ccbb-educativo/",
+      "paginas": [
+        {
+          "url": "https://ccbb.com.br/rio-de-janeiro/ccbb-educativo/",
+          "url_final": "https://ccbb.com.br/rio-de-janeiro/ccbb-educativo/",
+          "http": 200,
+          "sha256": "46000b135db43bdf04786321f63eb2479a05ab67d0d218f69eb9783294a63257",
+          "verificado_em": "2026-12-02T10:59:56.004878+00:00"
+        },
+        {
+          "url": "https://ccbb.com.br/rio-de-janeiro/programacao/",
+          "url_final": "https://ccbb.com.br/rio-de-janeiro/programacao/",
+          "http": 200,
+          "sha256": "61b24803d06eb4b5976cd3d6eb7f12c167b6a1e90a6589aa3d66a2bad0c43a95",
+          "verificado_em": "2026-12-02T10:59:58.850532+00:00"
+        }
+      ],
+      "tentativas": [
+        {
+          "url": "https://ccbb.com.br/rio-de-janeiro/ccbb-educativo/",
+          "url_final": "https://ccbb.com.br/rio-de-janeiro/ccbb-educativo/",
+          "http": 200,
+          "sha256": "46000b135db43bdf04786321f63eb2479a05ab67d0d218f69eb9783294a63257",
+          "verificado_em": "2026-12-02T10:59:56.004878+00:00"
+        },
+        {
+          "url": "https://ccbb.com.br/rio-de-janeiro/programacao/",
+          "url_final": "https://ccbb.com.br/rio-de-janeiro/programacao/",
+          "http": 200,
+          "sha256": "61b24803d06eb4b5976cd3d6eb7f12c167b6a1e90a6589aa3d66a2bad0c43a95",
+          "verificado_em": "2026-12-02T10:59:58.850532+00:00"
+        }
+      ],
+      "erros": [],
+      "extraidos": 3,
+      "status": "ok"
+    },
+    {
+      "fonte": "amanha",
+      "url": "https://museudoamanha.org.br/pt/programacao",
+      "paginas": [],
+      "tentativas": [
+        {
+          "url": "https://museudoamanha.org.br/pt/programacao",
+          "url_final": "https://museudoamanha.org.br/pt/programacao",
+          "http": 200,
+          "sha256": "16047eb8a1c7a4610080e636793ebbcb932c0665fda8aee60f0bc4264dc3c984",
+          "verificado_em": "2026-12-02T10:59:59.676053+00:00"
+        }
+      ],
+      "erros": [
+        {
+          "url": "https://museudoamanha.org.br/pt/programacao",
+          "erro": "Tela de verificação ou HTML sem agenda legível (mesmo que HTTP 200)"
+        }
+      ],
+      "extraidos": 0,
+      "status": "falha",
+      "alerta": "ZERO CANDIDATOS: revisar acesso, adequação infantil ou adaptador"
+    },
+    {
+      "fonte": "firjan",
+      "url": "https://casafirjan.com.br/agenda",
+      "paginas": [
+        {
+          "url": "https://casafirjan.com.br/agenda",
+          "url_final": "https://casafirjan.com.br/agenda",
+          "http": 200,
+          "sha256": "dfeb9e469b472d604474c77d6fcc67a9b3e0de01cb5b8c6cb9b8bd4364ef71cc",
+          "verificado_em": "2026-12-02T11:00:00.907314+00:00"
+        }
+      ],
+      "tentativas": [
+        {
+          "url": "https://casafirjan.com.br/agenda",
+          "url_final": "https://casafirjan.com.br/agenda",
+          "http": 200,
+          "sha256": "dfeb9e469b472d604474c77d6fcc67a9b3e0de01cb5b8c6cb9b8bd4364ef71cc",
+          "verificado_em": "2026-12-02T11:00:00.907314+00:00"
+        }
+      ],
+      "erros": [],
+      "extraidos": 0,
+      "status": "ok",
+      "alerta": "ZERO CANDIDATOS: revisar acesso, adequação infantil ou adaptador"
+    }
+  ],
+  "metricas": {
+    "novos": 20,
+    "reencontrados": 45,
+    "duplicatas_na_coleta": 8,
+    "expirados_novos": 13,
+    "total": 678,
+    "preservados": 658,
+    "pendentes_aprovacao": 73,
+    "expirados_total": 605
+  },
+  "publicacao": false,
+  "lote_R2_alterado": false
+}
