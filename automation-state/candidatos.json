@@ -27038,7 +27038,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-0be276569ac8849d",
@@ -27084,7 +27084,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-0c4275775c1f133b",
@@ -27130,7 +27130,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-36a45e33f2ab77bd",
@@ -27176,7 +27176,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-5b0a1149271277ec",
@@ -27222,7 +27222,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-b0434e50b74e0ae1",
@@ -27268,7 +27268,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-ba98985ea2ef9969",
@@ -27314,7 +27314,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-bcd773e7c4f27a4b",
@@ -27360,7 +27360,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-d225dc6cd64f96cb",
@@ -27406,7 +27406,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-d96b60dda96b1ada",
@@ -27452,7 +27452,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-e2f8d2e159b2f7c0",
@@ -27498,7 +27498,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-f4035d136de9abf7",
@@ -27544,6 +27544,282 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
+      "expirado": true
+    },
+    {
+      "id": "Q-097537c5176cc992",
+      "dados": {
+        "nome": "Big Jump USA - Shopping Via Brasil",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Big Jump USA - Shopping Via Brasil",
+        "preco": "50.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/big-jump-usa-shopping-via-brasil-2095",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Big Jump USA - Shopping Via Brasil",
+          "preco": "50.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "Big Jump USA - Shopping Via Brasil",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Big Jump USA - Shopping Via Brasil",
+        "preco": "50.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/big-jump-usa-shopping-via-brasil-2095",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Big Jump USA - Shopping Via Brasil",
+          "preco": "50.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-2c5b3f7b762f8a67",
+      "dados": {
+        "nome": "Day Use Le Canton",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Le Canton",
+        "preco": "128.18",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/day-use-le-canton-3906",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Le Canton",
+          "preco": "128.18"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "Day Use Le Canton",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Le Canton",
+        "preco": "128.18",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/day-use-le-canton-3906",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Le Canton",
+          "preco": "128.18"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-39283858022c48f5",
+      "dados": {
+        "nome": "AquaRio",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "AquaRio",
+        "preco": "73.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/aquario-2466",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "AquaRio",
+          "preco": "73.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "AquaRio",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "AquaRio",
+        "preco": "73.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/aquario-2466",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "AquaRio",
+          "preco": "73.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-48e79b18412bf225",
+      "dados": {
+        "nome": "Yup Star Roda Gigante do Rio",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Yup Star Roda Gigante do Rio",
+        "preco": "39.90",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/yup-star-roda-gigante-do-rio-2490",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Yup Star Roda Gigante do Rio",
+          "preco": "39.90"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "Yup Star Roda Gigante do Rio",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Yup Star Roda Gigante do Rio",
+        "preco": "39.90",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/yup-star-roda-gigante-do-rio-2490",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Yup Star Roda Gigante do Rio",
+          "preco": "39.90"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-61dcf85b521dbc2f",
+      "dados": {
+        "nome": "Kolmeia Kids",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Norte Shopping",
+        "preco": "24.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/kolmeia-kids-4174",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Norte Shopping",
+          "preco": "24.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "Kolmeia Kids",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Norte Shopping",
+        "preco": "24.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/kolmeia-kids-4174",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Norte Shopping",
+          "preco": "24.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-69e8d11ef47c94fd",
+      "dados": {
+        "nome": "Museu Flamengo + Tour na Gávea",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Museu Flamengo",
+        "preco": "35.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/museu-flamengo-tour-na-gavea-2471",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Museu Flamengo",
+          "preco": "35.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "Museu Flamengo + Tour na Gávea",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Museu Flamengo",
+        "preco": "35.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/museu-flamengo-tour-na-gavea-2471",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Museu Flamengo",
+          "preco": "35.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
       "expirado": false
     },
     {
@@ -27570,7 +27846,7 @@
       "primeira_deteccao": "2026-12-02T10:59:49.443883+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Parc Magique no Le Canton",
         "data": "2026-12-03",
@@ -27616,7 +27892,7 @@
       "primeira_deteccao": "2026-12-01T02:39:19.859375+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Parque Shanghai",
         "data": "2026-12-03",
@@ -27631,6 +27907,52 @@
           "fim": "",
           "local": "Parque Shanghai",
           "preco": "40.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-776b627aaeafbed5",
+      "dados": {
+        "nome": "Saveiros Tour - Baía de Guanabara",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Marina da Glória",
+        "preco": "47.50",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/saveiros-tour-baia-de-guanabara-2923",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Marina da Glória",
+          "preco": "47.50"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "Saveiros Tour - Baía de Guanabara",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Marina da Glória",
+        "preco": "47.50",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/saveiros-tour-baia-de-guanabara-2923",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Marina da Glória",
+          "preco": "47.50"
         },
         "periodo": "",
         "cancelado": false,
@@ -27662,7 +27984,7 @@
       "primeira_deteccao": "2026-12-01T02:39:19.859375+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Babilônia Circus Apresenta Disney Magic Show",
         "data": "2026-12-03",
@@ -27677,6 +27999,190 @@
           "fim": "",
           "local": "Shopping Via Parque",
           "preco": "25.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-87eeff56f311e149",
+      "dados": {
+        "nome": "Tour do Maracanã",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Estádio do Maracanã",
+        "preco": "40.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/tour-do-maracana-1700",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Estádio do Maracanã",
+          "preco": "40.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "Tour do Maracanã",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Estádio do Maracanã",
+        "preco": "40.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/tour-do-maracana-1700",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Estádio do Maracanã",
+          "preco": "40.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-882ffb5e950eab6d",
+      "dados": {
+        "nome": "BioParque do Rio",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "BioParque do Rio",
+        "preco": "34.50",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/bioparque-do-rio-3031",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "BioParque do Rio",
+          "preco": "34.50"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "BioParque do Rio",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "BioParque do Rio",
+        "preco": "34.50",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/bioparque-do-rio-3031",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "BioParque do Rio",
+          "preco": "34.50"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-97f687a36086476d",
+      "dados": {
+        "nome": "Museu Flamengo",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Museu Flamengo",
+        "preco": "25.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/museu-flamengo-2470",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Museu Flamengo",
+          "preco": "25.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "Museu Flamengo",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Museu Flamengo",
+        "preco": "25.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/museu-flamengo-2470",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Museu Flamengo",
+          "preco": "25.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-e13075959eede745",
+      "dados": {
+        "nome": "Big Jump USA - Shopping Aerotown",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Big Jump USA - Aerotown",
+        "preco": "59.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/big-jump-usa-shopping-aerotown-2088",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Big Jump USA - Aerotown",
+          "preco": "59.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "Big Jump USA - Shopping Aerotown",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Big Jump USA - Aerotown",
+        "preco": "59.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/big-jump-usa-shopping-aerotown-2088",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Big Jump USA - Aerotown",
+          "preco": "59.00"
         },
         "periodo": "",
         "cancelado": false,
@@ -27708,7 +28214,7 @@
       "primeira_deteccao": "2026-12-01T02:39:19.859375+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Guapi Parque das Águas",
         "data": "2026-12-03",
@@ -27777,6 +28283,52 @@
       "expirado": false
     },
     {
+      "id": "Q-ff78026ad078aac4",
+      "dados": {
+        "nome": "Espaço Voltz Parkour & Trampolim Park - Barra",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Espaço Voltz Parkour & Trampolim Park - Via Parque Shopping - Barra da Tijuca",
+        "preco": "57.40",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/voltz-parkour-barra-1562",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Espaço Voltz Parkour & Trampolim Park - Via Parque Shopping - Barra da Tijuca",
+          "preco": "57.40"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "Espaço Voltz Parkour & Trampolim Park - Barra",
+        "data": "2026-12-03",
+        "hora": null,
+        "local": "Espaço Voltz Parkour & Trampolim Park - Via Parque Shopping - Barra da Tijuca",
+        "preco": "57.40",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/voltz-parkour-barra-1562",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-03",
+          "fim": "",
+          "local": "Espaço Voltz Parkour & Trampolim Park - Via Parque Shopping - Barra da Tijuca",
+          "preco": "57.40"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
       "id": "Q-53e9537994d0ebca",
       "dados": {
         "nome": "Patati Patatá Circo Show",
@@ -27800,7 +28352,7 @@
       "primeira_deteccao": "2026-12-01T02:39:19.859375+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Patati Patatá Circo Show",
         "data": "2026-12-04",
@@ -27846,7 +28398,7 @@
       "primeira_deteccao": "2026-11-09T22:31:50.233866+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Escola do Rock",
         "data": "2026-12-04",
@@ -27892,7 +28444,7 @@
       "primeira_deteccao": "2026-12-01T02:39:19.859375+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Escola do Rock",
         "data": "2026-12-04",
@@ -27984,7 +28536,7 @@
       "primeira_deteccao": "2026-12-01T02:39:19.859375+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "A Fantástica Fábrica de Chocolate",
         "data": "2026-12-05",
@@ -28030,7 +28582,7 @@
       "primeira_deteccao": "2026-11-09T22:31:50.233866+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Escola do Rock",
         "data": "2026-12-05",
@@ -28072,7 +28624,7 @@
       "primeira_deteccao": "2026-11-11T19:43:38.288540+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Sábado Musical com Jubarte, uma Viagem pelo Brasil",
         "data": "2026-12-05",
@@ -28160,7 +28712,7 @@
       "primeira_deteccao": "2026-12-02T10:59:49.443883+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "A Fantástica Fábrica de Chocolate",
         "data": "2026-12-05",
@@ -28206,7 +28758,7 @@
       "primeira_deteccao": "2026-11-24T22:37:04.514863+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Encontro da Nação - Museu Flamengo",
         "data": "2026-12-05",
@@ -28252,7 +28804,7 @@
       "primeira_deteccao": "2026-12-01T02:39:19.859375+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Dingo Béu e o Elfo Maluco",
         "data": "2026-12-05",
@@ -28294,7 +28846,7 @@
       "primeira_deteccao": "2026-11-13T19:52:33.935588+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Dia Mundial do Solo (GRATUITO)",
         "data": "2026-12-05",
@@ -28336,7 +28888,7 @@
       "primeira_deteccao": "2026-11-21T19:29:42.738622+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Sábado Musical com Jubarte, Uma Viagem pelo Brasil",
         "data": "2026-12-05",
@@ -28382,7 +28934,7 @@
       "primeira_deteccao": "2026-11-21T19:29:42.738622+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Frozen e o Natal Mágico de Olaf",
         "data": "2026-12-05",
@@ -28428,7 +28980,7 @@
       "primeira_deteccao": "2026-12-02T10:59:49.443883+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Dingo Béu e o Elfo Maluco",
         "data": "2026-12-05",
@@ -28520,7 +29072,7 @@
       "primeira_deteccao": "2026-12-01T02:39:19.859375+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Patrulhinha de Natal",
         "data": "2026-12-05",
@@ -28602,7 +29154,7 @@
       "primeira_deteccao": "2026-12-01T02:39:19.859375+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Tangolomango – Cantigas, Histórias e Brincadeiras",
         "data": "2026-12-06",
@@ -28648,7 +29200,7 @@
       "primeira_deteccao": "2026-11-29T20:42:09.861968+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Natal Mágico na Casa da Gabby",
         "data": "2026-12-06",
@@ -28694,7 +29246,7 @@
       "primeira_deteccao": "2026-12-02T10:59:49.443883+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "A Fantástica Fábrica de Chocolate",
         "data": "2026-12-06",
@@ -28740,7 +29292,7 @@
       "primeira_deteccao": "2026-12-01T02:39:19.859375+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Um Natal Congelante, O Musical ao Vivo",
         "data": "2026-12-06",
@@ -28786,7 +29338,7 @@
       "primeira_deteccao": "2026-12-02T10:59:49.443883+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Dingo Béu e o Elfo Maluco",
         "data": "2026-12-06",
@@ -28828,7 +29380,7 @@
       "primeira_deteccao": "2026-11-24T22:37:04.514863+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Tangolomango – cantigas, histórias e brincadeiras",
         "data": "2026-12-06",
@@ -28916,7 +29468,7 @@
       "primeira_deteccao": "2026-11-09T22:31:50.233866+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Escola do Rock",
         "data": "2026-12-06",
@@ -28962,7 +29514,7 @@
       "primeira_deteccao": "2026-11-05T20:06:58.250869+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Um Natal Congelante, O Musical ao Vivo",
         "data": "2026-12-06",
@@ -29008,7 +29560,7 @@
       "primeira_deteccao": "2026-11-27T21:28:04.184493+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Domingo no Parc Magique Le Canton",
         "data": "2026-12-06",
@@ -29020,6 +29572,190 @@
         "validacao": "sessao_plataforma",
         "evidencia": {
           "inicio": "2026-12-06",
+          "fim": "",
+          "local": "Le Canton",
+          "preco": "790.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-495c24ec44e18670",
+      "dados": {
+        "nome": "Colônia de Férias Gecrear - Flamengo",
+        "data": "2026-12-07",
+        "hora": null,
+        "local": "Clube de Regatas do Flamengo",
+        "preco": "620.38",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/colonia-de-ferias-gecrear-flamengo-400",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-07",
+          "fim": "",
+          "local": "Clube de Regatas do Flamengo",
+          "preco": "620.38"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "Colônia de Férias Gecrear - Flamengo",
+        "data": "2026-12-07",
+        "hora": null,
+        "local": "Clube de Regatas do Flamengo",
+        "preco": "620.38",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/colonia-de-ferias-gecrear-flamengo-400",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-07",
+          "fim": "",
+          "local": "Clube de Regatas do Flamengo",
+          "preco": "620.38"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-86010eb54b4886ee",
+      "dados": {
+        "nome": "Colônia de Férias Gecrear - Laranjeiras",
+        "data": "2026-12-07",
+        "hora": null,
+        "local": "Clube Sociedade Hebraica",
+        "preco": "586.54",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/colonia-de-ferias-gecrear-laranjeiras-1786",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-07",
+          "fim": "",
+          "local": "Clube Sociedade Hebraica",
+          "preco": "586.54"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "Colônia de Férias Gecrear - Laranjeiras",
+        "data": "2026-12-07",
+        "hora": null,
+        "local": "Clube Sociedade Hebraica",
+        "preco": "586.54",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/colonia-de-ferias-gecrear-laranjeiras-1786",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-07",
+          "fim": "",
+          "local": "Clube Sociedade Hebraica",
+          "preco": "586.54"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-cd5f2e64636af9d1",
+      "dados": {
+        "nome": "Colônia de Férias Gecrear - Leblon (Paissandu)",
+        "data": "2026-12-07",
+        "hora": null,
+        "local": "Atlético Clube Paissandu",
+        "preco": "673.02",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/colonia-de-ferias-gecrear-leblon-paissandu-71",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-07",
+          "fim": "",
+          "local": "Atlético Clube Paissandu",
+          "preco": "673.02"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "Colônia de Férias Gecrear - Leblon (Paissandu)",
+        "data": "2026-12-07",
+        "hora": null,
+        "local": "Atlético Clube Paissandu",
+        "preco": "673.02",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/colonia-de-ferias-gecrear-leblon-paissandu-71",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-07",
+          "fim": "",
+          "local": "Atlético Clube Paissandu",
+          "preco": "673.02"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-7d0fb9435800152b",
+      "dados": {
+        "nome": "Quinta no Parc Magique Le Canton",
+        "data": "2026-12-10",
+        "hora": null,
+        "local": "Le Canton",
+        "preco": "790.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/quinta-no-parc-magique-le-canton-3911",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-10",
+          "fim": "",
+          "local": "Le Canton",
+          "preco": "790.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "Quinta no Parc Magique Le Canton",
+        "data": "2026-12-10",
+        "hora": null,
+        "local": "Le Canton",
+        "preco": "790.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/quinta-no-parc-magique-le-canton-3911",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-10",
           "fim": "",
           "local": "Le Canton",
           "preco": "790.00"
@@ -29100,7 +29836,7 @@
       "primeira_deteccao": "2026-11-09T22:31:50.233866+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Escola do Rock",
         "data": "2026-12-11",
@@ -29146,7 +29882,7 @@
       "primeira_deteccao": "2026-11-16T22:20:12.408209+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Patrulhinha de Natal",
         "data": "2026-12-12",
@@ -29192,7 +29928,7 @@
       "primeira_deteccao": "2026-11-21T19:29:42.738622+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Os Três Porquinhos em Busca do Papai Noel",
         "data": "2026-12-12",
@@ -29238,7 +29974,7 @@
       "primeira_deteccao": "2026-11-14T18:18:17.584452+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Um Natal Congelante, O Musical ao Vivo",
         "data": "2026-12-12",
@@ -29284,7 +30020,7 @@
       "primeira_deteccao": "2026-12-02T10:59:49.443883+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Dingo Béu e o Elfo Maluco",
         "data": "2026-12-12",
@@ -29330,7 +30066,7 @@
       "primeira_deteccao": "2026-12-02T10:59:49.443883+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "A Fantástica Fábrica de Chocolate",
         "data": "2026-12-12",
@@ -29376,7 +30112,7 @@
       "primeira_deteccao": "2026-12-01T02:39:19.859375+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Alakazam, Um Show de Mágica",
         "data": "2026-12-12",
@@ -29422,7 +30158,7 @@
       "primeira_deteccao": "2026-11-09T22:31:50.233866+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Escola do Rock",
         "data": "2026-12-12",
@@ -29437,6 +30173,52 @@
           "fim": "2026-12-12T16:00:00-03:00",
           "local": "EcoVilla Ri Happy",
           "preco": "45.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-03eb70f23db192f0",
+      "dados": {
+        "nome": "A Comédia dos Erros",
+        "data": "2026-12-13",
+        "hora": null,
+        "local": "Teatro dos Quatro - Shopping da Gávea",
+        "preco": "50.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/a-comedia-dos-erros-4291",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-13",
+          "fim": "",
+          "local": "Teatro dos Quatro - Shopping da Gávea",
+          "preco": "50.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "A Comédia dos Erros",
+        "data": "2026-12-13",
+        "hora": null,
+        "local": "Teatro dos Quatro - Shopping da Gávea",
+        "preco": "50.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/a-comedia-dos-erros-4291",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-13",
+          "fim": "",
+          "local": "Teatro dos Quatro - Shopping da Gávea",
+          "preco": "50.00"
         },
         "periodo": "",
         "cancelado": false,
@@ -29468,7 +30250,7 @@
       "primeira_deteccao": "2026-11-24T00:04:19.593567+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Bita em Festa dos Bichos",
         "data": "2026-12-13",
@@ -29514,7 +30296,7 @@
       "primeira_deteccao": "2026-12-02T10:59:49.443883+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "A Fantástica Fábrica de Chocolate",
         "data": "2026-12-13",
@@ -29560,7 +30342,7 @@
       "primeira_deteccao": "2026-11-09T22:31:50.233866+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Escola do Rock",
         "data": "2026-12-13",
@@ -29575,6 +30357,52 @@
           "fim": "2026-12-13T16:00:00-03:00",
           "local": "EcoVilla Ri Happy",
           "preco": "45.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-3e42158077c37d43",
+      "dados": {
+        "nome": "Colônia de Férias da Antonia",
+        "data": "2026-12-14",
+        "hora": null,
+        "local": "Clube AABB - Lagoa",
+        "preco": "180.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/colonia-de-ferias-da-antonia-2827",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-14",
+          "fim": "",
+          "local": "Clube AABB - Lagoa",
+          "preco": "180.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
+      "observacao_atual": {
+        "nome": "Colônia de Férias da Antonia",
+        "data": "2026-12-14",
+        "hora": null,
+        "local": "Clube AABB - Lagoa",
+        "preco": "180.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/colonia-de-ferias-da-antonia-2827",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2026-12-14",
+          "fim": "",
+          "local": "Clube AABB - Lagoa",
+          "preco": "180.00"
         },
         "periodo": "",
         "cancelado": false,
@@ -29606,7 +30434,7 @@
       "primeira_deteccao": "2026-11-21T19:29:42.738622+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Natal do Bita",
         "data": "2026-12-20",
@@ -29652,7 +30480,7 @@
       "primeira_deteccao": "2026-12-01T02:39:19.859375+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "O Natal Mágico do Mickey",
         "data": "2026-12-23",
@@ -29698,7 +30526,7 @@
       "primeira_deteccao": "2026-12-01T02:39:19.859375+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "O Natal Mágico do Mickey",
         "data": "2026-12-23",
@@ -29744,7 +30572,7 @@
       "primeira_deteccao": "2026-11-22T19:50:52.076800+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Os Saltimbancos no Ritmo do Natal",
         "data": "2026-12-26",
@@ -29790,7 +30618,7 @@
       "primeira_deteccao": "2026-11-18T20:43:25.068825+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Os Saltimbancos no Ritmo do Natal",
         "data": "2026-12-26",
@@ -29836,7 +30664,7 @@
       "primeira_deteccao": "2026-11-05T20:06:58.250869+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "O Grinch: Uma História de Natal",
         "data": "2026-12-26",
@@ -29882,7 +30710,7 @@
       "primeira_deteccao": "2026-11-22T19:50:52.076800+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Os Saltimbancos no Ritmo do Natal",
         "data": "2026-12-27",
@@ -29928,7 +30756,7 @@
       "primeira_deteccao": "2026-11-24T00:04:19.593567+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Natal Mágico na Casa da Gabby",
         "data": "2026-12-27",
@@ -29974,7 +30802,7 @@
       "primeira_deteccao": "2026-11-24T00:04:19.593567+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Natal Mágico na Casa da Gabby",
         "data": "2026-12-27",
@@ -30020,7 +30848,7 @@
       "primeira_deteccao": "2026-11-24T00:04:19.593567+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Trilhas Épicas De Game Of Thrones E Senhor Dos Anéis",
         "data": "2027-01-23",
@@ -30066,7 +30894,7 @@
       "primeira_deteccao": "2026-11-24T00:04:19.593567+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Evy, Baddie, Vai! Tour",
         "data": "2027-01-30",
@@ -30112,7 +30940,7 @@
       "primeira_deteccao": "2026-11-24T00:04:19.593567+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-11-24T00:04:19.593567+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Show da Jessica em: Meu Mundo",
         "data": "2027-03-13",
@@ -30195,7 +31023,7 @@
       "primeira_deteccao": "2026-11-03T18:27:31.851599+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "Ateliê Aberto — CCBB Educativo",
         "data": null,
@@ -30235,7 +31063,7 @@
       "primeira_deteccao": "2026-11-03T18:27:31.851599+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "PEQUENOS EXPLORADORES — CCBB Educativo",
         "data": null,
@@ -30275,7 +31103,7 @@
       "primeira_deteccao": "2026-11-03T18:27:31.851599+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-02T10:59:49.443883+00:00",
+      "ultima_deteccao": "2026-12-03T15:08:38.104737+00:00",
       "observacao_atual": {
         "nome": "LABORATÓRIO DE MÚSICA — CCBB Educativo",
         "data": null,
@@ -30295,5 +31123,5 @@
       "expirado": false
     }
   ],
-  "atualizado_em": "2026-12-02T10:59:49.443883+00:00"
+  "atualizado_em": "2026-12-03T15:08:38.104737+00:00"
 }
