@@ -48900,7 +48900,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-0859e611f101b7c7",
@@ -48946,7 +48946,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-1b732348313a97e0",
@@ -48992,7 +48992,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-1bc8f965f1d077bf",
@@ -49038,7 +49038,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-52c1d13cc6e07036",
@@ -49084,7 +49084,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-ae6390f9dabfb2d1",
@@ -49130,7 +49130,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-c417c0dc5130a427",
@@ -49176,7 +49176,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-cf832732a9203d45",
@@ -49222,7 +49222,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-f24481bddd4a1863",
@@ -49268,7 +49268,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-fafec4713c503523",
@@ -49314,7 +49314,7 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
-      "expirado": false
+      "expirado": true
     },
     {
       "id": "Q-ff204ed3df431421",
@@ -49360,6 +49360,190 @@
         "cancelado": false,
         "fonte": "clubinho"
       },
+      "expirado": true
+    },
+    {
+      "id": "Q-678705b6f17b8317",
+      "dados": {
+        "nome": "Yup Star Roda Gigante do Rio",
+        "data": "2027-01-01",
+        "hora": null,
+        "local": "Yup Star Roda Gigante do Rio",
+        "preco": "39.90",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/yup-star-roda-gigante-do-rio-2490",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-01",
+          "fim": "",
+          "local": "Yup Star Roda Gigante do Rio",
+          "preco": "39.90"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "observacao_atual": {
+        "nome": "Yup Star Roda Gigante do Rio",
+        "data": "2027-01-01",
+        "hora": null,
+        "local": "Yup Star Roda Gigante do Rio",
+        "preco": "39.90",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/yup-star-roda-gigante-do-rio-2490",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-01",
+          "fim": "",
+          "local": "Yup Star Roda Gigante do Rio",
+          "preco": "39.90"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-acc416661138bebf",
+      "dados": {
+        "nome": "AquaRio",
+        "data": "2027-01-01",
+        "hora": null,
+        "local": "AquaRio",
+        "preco": "79.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/aquario-2466",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-01",
+          "fim": "",
+          "local": "AquaRio",
+          "preco": "79.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "observacao_atual": {
+        "nome": "AquaRio",
+        "data": "2027-01-01",
+        "hora": null,
+        "local": "AquaRio",
+        "preco": "79.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/aquario-2466",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-01",
+          "fim": "",
+          "local": "AquaRio",
+          "preco": "79.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-b67b58de0fdb629c",
+      "dados": {
+        "nome": "Tour do Maracanã",
+        "data": "2027-01-01",
+        "hora": null,
+        "local": "Estádio do Maracanã",
+        "preco": "40.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/tour-do-maracana-1700",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-01",
+          "fim": "",
+          "local": "Estádio do Maracanã",
+          "preco": "40.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "observacao_atual": {
+        "nome": "Tour do Maracanã",
+        "data": "2027-01-01",
+        "hora": null,
+        "local": "Estádio do Maracanã",
+        "preco": "40.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/tour-do-maracana-1700",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-01",
+          "fim": "",
+          "local": "Estádio do Maracanã",
+          "preco": "40.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-d9d5531adf401938",
+      "dados": {
+        "nome": "BioParque do Rio",
+        "data": "2027-01-01",
+        "hora": null,
+        "local": "BioParque do Rio",
+        "preco": "32.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/bioparque-do-rio-3031",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-01",
+          "fim": "",
+          "local": "BioParque do Rio",
+          "preco": "32.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "observacao_atual": {
+        "nome": "BioParque do Rio",
+        "data": "2027-01-01",
+        "hora": null,
+        "local": "BioParque do Rio",
+        "preco": "32.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/bioparque-do-rio-3031",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-01",
+          "fim": "",
+          "local": "BioParque do Rio",
+          "preco": "32.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
       "expirado": false
     },
     {
@@ -49386,7 +49570,7 @@
       "primeira_deteccao": "2026-12-23T19:09:41.385797+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Guapi Parque das Águas",
         "data": "2027-01-01",
@@ -49401,6 +49585,52 @@
           "fim": "",
           "local": "Guapi Parque das Águas",
           "preco": "39.90"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-1484800362f7f43a",
+      "dados": {
+        "nome": "XPERIENCE LAND",
+        "data": "2027-01-02",
+        "hora": null,
+        "local": "Shopping Via Parque",
+        "preco": "60.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/xperience-land-4300",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-02",
+          "fim": "",
+          "local": "Shopping Via Parque",
+          "preco": "60.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "observacao_atual": {
+        "nome": "XPERIENCE LAND",
+        "data": "2027-01-02",
+        "hora": null,
+        "local": "Shopping Via Parque",
+        "preco": "60.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/xperience-land-4300",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-02",
+          "fim": "",
+          "local": "Shopping Via Parque",
+          "preco": "60.00"
         },
         "periodo": "",
         "cancelado": false,
@@ -49432,7 +49662,7 @@
       "primeira_deteccao": "2026-12-28T22:44:19.324524+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Parque Shanghai",
         "data": "2027-01-02",
@@ -49478,7 +49708,7 @@
       "primeira_deteccao": "2026-12-29T20:11:02.671199+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Encontro da Nação - Museu Flamengo",
         "data": "2027-01-02",
@@ -49524,7 +49754,7 @@
       "primeira_deteccao": "2026-12-28T22:44:19.324524+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "A Casa Mágica da Gabby",
         "data": "2027-01-02",
@@ -49539,6 +49769,98 @@
           "fim": "",
           "local": "Teatro Brigitte Blair",
           "preco": "49.90"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-463b1f415aed924b",
+      "dados": {
+        "nome": "Big Jump USA - Shopping Via Brasil",
+        "data": "2027-01-02",
+        "hora": null,
+        "local": "Big Jump USA - Shopping Via Brasil",
+        "preco": "50.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/big-jump-usa-shopping-via-brasil-2095",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-02",
+          "fim": "",
+          "local": "Big Jump USA - Shopping Via Brasil",
+          "preco": "50.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "observacao_atual": {
+        "nome": "Big Jump USA - Shopping Via Brasil",
+        "data": "2027-01-02",
+        "hora": null,
+        "local": "Big Jump USA - Shopping Via Brasil",
+        "preco": "50.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/big-jump-usa-shopping-via-brasil-2095",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-02",
+          "fim": "",
+          "local": "Big Jump USA - Shopping Via Brasil",
+          "preco": "50.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-50813d86c353d57d",
+      "dados": {
+        "nome": "Museu Flamengo",
+        "data": "2027-01-02",
+        "hora": null,
+        "local": "Museu Flamengo",
+        "preco": "25.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/museu-flamengo-2470",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-02",
+          "fim": "",
+          "local": "Museu Flamengo",
+          "preco": "25.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "observacao_atual": {
+        "nome": "Museu Flamengo",
+        "data": "2027-01-02",
+        "hora": null,
+        "local": "Museu Flamengo",
+        "preco": "25.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/museu-flamengo-2470",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-02",
+          "fim": "",
+          "local": "Museu Flamengo",
+          "preco": "25.00"
         },
         "periodo": "",
         "cancelado": false,
@@ -49570,7 +49892,7 @@
       "primeira_deteccao": "2026-12-11T05:59:00.490302+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Minions em Férias",
         "data": "2027-01-02",
@@ -49585,6 +49907,98 @@
           "fim": "",
           "local": "Teatro dos Quatro - Shopping da Gávea",
           "preco": "57.50"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-7acf9912ce2db22a",
+      "dados": {
+        "nome": "Big Jump USA - Shopping Aerotown",
+        "data": "2027-01-02",
+        "hora": null,
+        "local": "Big Jump USA - Aerotown",
+        "preco": "59.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/big-jump-usa-shopping-aerotown-2088",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-02",
+          "fim": "",
+          "local": "Big Jump USA - Aerotown",
+          "preco": "59.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "observacao_atual": {
+        "nome": "Big Jump USA - Shopping Aerotown",
+        "data": "2027-01-02",
+        "hora": null,
+        "local": "Big Jump USA - Aerotown",
+        "preco": "59.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/big-jump-usa-shopping-aerotown-2088",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-02",
+          "fim": "",
+          "local": "Big Jump USA - Aerotown",
+          "preco": "59.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-7ba6f4e74c709e7e",
+      "dados": {
+        "nome": "Saveiros Tour - Baía de Guanabara",
+        "data": "2027-01-02",
+        "hora": null,
+        "local": "Marina da Glória",
+        "preco": "47.50",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/saveiros-tour-baia-de-guanabara-2923",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-02",
+          "fim": "",
+          "local": "Marina da Glória",
+          "preco": "47.50"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "observacao_atual": {
+        "nome": "Saveiros Tour - Baía de Guanabara",
+        "data": "2027-01-02",
+        "hora": null,
+        "local": "Marina da Glória",
+        "preco": "47.50",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/saveiros-tour-baia-de-guanabara-2923",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-02",
+          "fim": "",
+          "local": "Marina da Glória",
+          "preco": "47.50"
         },
         "periodo": "",
         "cancelado": false,
@@ -49616,7 +50030,7 @@
       "primeira_deteccao": "2026-12-28T22:44:19.324524+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Thurminha da Patrulhinha",
         "data": "2027-01-02",
@@ -49662,7 +50076,7 @@
       "primeira_deteccao": "2026-12-31T19:59:24.395097+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Day Use Le Canton",
         "data": "2027-01-02",
@@ -49677,6 +50091,98 @@
           "fim": "",
           "local": "Le Canton",
           "preco": "236.50"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-f3a6d513ab52f9ec",
+      "dados": {
+        "nome": "Parc Magique no Le Canton",
+        "data": "2027-01-02",
+        "hora": null,
+        "local": "Le Canton",
+        "preco": "56.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/parc-magique-no-le-canton-2170",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-02",
+          "fim": "",
+          "local": "Le Canton",
+          "preco": "56.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "observacao_atual": {
+        "nome": "Parc Magique no Le Canton",
+        "data": "2027-01-02",
+        "hora": null,
+        "local": "Le Canton",
+        "preco": "56.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/parc-magique-no-le-canton-2170",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-02",
+          "fim": "",
+          "local": "Le Canton",
+          "preco": "56.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-ffc6888d55f73c52",
+      "dados": {
+        "nome": "Museu Flamengo + Tour na Gávea",
+        "data": "2027-01-02",
+        "hora": null,
+        "local": "Museu Flamengo",
+        "preco": "35.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/museu-flamengo-tour-na-gavea-2471",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-02",
+          "fim": "",
+          "local": "Museu Flamengo",
+          "preco": "35.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "observacao_atual": {
+        "nome": "Museu Flamengo + Tour na Gávea",
+        "data": "2027-01-02",
+        "hora": null,
+        "local": "Museu Flamengo",
+        "preco": "35.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/museu-flamengo-tour-na-gavea-2471",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-02",
+          "fim": "",
+          "local": "Museu Flamengo",
+          "preco": "35.00"
         },
         "periodo": "",
         "cancelado": false,
@@ -49708,7 +50214,7 @@
       "primeira_deteccao": "2026-12-29T20:11:02.671199+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Spidey Amigos Aventureiros",
         "data": "2027-01-03",
@@ -49800,7 +50306,7 @@
       "primeira_deteccao": "2026-12-29T20:11:02.671199+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Spidey Amigos Aventureiros",
         "data": "2027-01-03",
@@ -49846,7 +50352,7 @@
       "primeira_deteccao": "2026-12-30T23:33:24.397149+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "O Grinch: Uma História de Natal",
         "data": "2027-01-03",
@@ -49892,7 +50398,7 @@
       "primeira_deteccao": "2026-12-05T20:42:18.405466+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Trupe da Patrulha",
         "data": "2027-01-03",
@@ -50122,7 +50628,7 @@
       "primeira_deteccao": "2026-12-16T21:15:22.977884+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Quinta no Parc Magique Le Canton",
         "data": "2027-01-07",
@@ -50168,7 +50674,7 @@
       "primeira_deteccao": "2026-12-21T21:10:20.402211+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Patati Patatá Circo Show",
         "data": "2027-01-08",
@@ -50214,7 +50720,7 @@
       "primeira_deteccao": "2026-12-15T10:10:29.431523+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Pinóquio, O Menino dos Sonhos",
         "data": "2027-01-09",
@@ -50260,7 +50766,7 @@
       "primeira_deteccao": "2026-12-15T10:10:29.431523+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Pinóquio, O Menino dos Sonhos",
         "data": "2027-01-09",
@@ -50306,7 +50812,7 @@
       "primeira_deteccao": "2026-12-11T05:59:00.490302+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Os Sonhos de Tom e Théo",
         "data": "2027-01-09",
@@ -50352,7 +50858,7 @@
       "primeira_deteccao": "2026-12-11T05:59:00.490302+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Moana e a Concha Mágica",
         "data": "2027-01-09",
@@ -50444,7 +50950,7 @@
       "primeira_deteccao": "2026-12-11T05:59:00.490302+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Guardiões da Amazônia",
         "data": "2027-01-09",
@@ -50490,7 +50996,7 @@
       "primeira_deteccao": "2026-12-12T05:58:13.405289+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Fantasy Uma Viagem Musical",
         "data": "2027-01-09",
@@ -50536,7 +51042,7 @@
       "primeira_deteccao": "2026-12-23T19:09:41.385797+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Cris Barulins - Pandeirodê",
         "data": "2027-01-09",
@@ -50582,7 +51088,7 @@
       "primeira_deteccao": "2026-12-29T20:11:02.671199+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Chaves, Foi sem Querer Querendo",
         "data": "2027-01-09",
@@ -50628,7 +51134,7 @@
       "primeira_deteccao": "2026-12-11T05:59:00.490302+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Os Sonhos de Tom e Théo",
         "data": "2027-01-09",
@@ -50674,7 +51180,7 @@
       "primeira_deteccao": "2026-12-15T10:10:29.431523+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Pinóquio, O Menino dos Sonhos",
         "data": "2027-01-10",
@@ -50689,6 +51195,52 @@
           "fim": "2027-01-10T16:00:00-03:00",
           "local": "Teatro Fashion Mall",
           "preco": "49.99"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "expirado": false
+    },
+    {
+      "id": "Q-66f2b3d87228d0cb",
+      "dados": {
+        "nome": "Domingo no Parc Magique Le Canton",
+        "data": "2027-01-10",
+        "hora": null,
+        "local": "Le Canton",
+        "preco": "870.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/domingo-no-parc-magique-le-canton-2247",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-10",
+          "fim": "",
+          "local": "Le Canton",
+          "preco": "870.00"
+        },
+        "periodo": "",
+        "cancelado": false,
+        "fonte": "clubinho"
+      },
+      "primeira_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "status_editorial": "aguardando_aprovacao",
+      "lote_origem": null,
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
+      "observacao_atual": {
+        "nome": "Domingo no Parc Magique Le Canton",
+        "data": "2027-01-10",
+        "hora": null,
+        "local": "Le Canton",
+        "preco": "870.00",
+        "idade": null,
+        "url": "https://clubinhodeofertas.com.br/rio-de-janeiro/domingo-no-parc-magique-le-canton-2247",
+        "validacao": "sessao_plataforma",
+        "evidencia": {
+          "inicio": "2027-01-10",
+          "fim": "",
+          "local": "Le Canton",
+          "preco": "870.00"
         },
         "periodo": "",
         "cancelado": false,
@@ -50720,7 +51272,7 @@
       "primeira_deteccao": "2026-12-11T05:59:00.490302+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Os Sonhos de Tom e Théo",
         "data": "2027-01-10",
@@ -50766,7 +51318,7 @@
       "primeira_deteccao": "2026-12-30T23:33:24.397149+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Colônia de Férias Gecrear - Laranjeiras",
         "data": "2027-01-11",
@@ -50812,7 +51364,7 @@
       "primeira_deteccao": "2026-12-30T23:33:24.397149+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Colônia de Férias Gecrear - Flamengo",
         "data": "2027-01-11",
@@ -50858,7 +51410,7 @@
       "primeira_deteccao": "2026-12-27T18:08:22.140013+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Colônia de Férias da Antonia",
         "data": "2027-01-11",
@@ -50904,7 +51456,7 @@
       "primeira_deteccao": "2026-12-10T03:21:06.975638+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Colônia Fazendo Arte nas Férias - Botafogo",
         "data": "2027-01-11",
@@ -50950,7 +51502,7 @@
       "primeira_deteccao": "2026-12-30T23:33:24.397149+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Colônia de Férias Gecrear - Leblon (Paissandu)",
         "data": "2027-01-11",
@@ -50996,7 +51548,7 @@
       "primeira_deteccao": "2026-12-10T03:21:06.975638+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Colônia Fazendo Arte nas Férias - Tijuca",
         "data": "2027-01-11",
@@ -51042,7 +51594,7 @@
       "primeira_deteccao": "2026-12-11T05:59:00.490302+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Os Sonhos de Tom e Théo",
         "data": "2027-01-16",
@@ -51088,7 +51640,7 @@
       "primeira_deteccao": "2026-12-23T19:09:41.385797+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Top 10 da Galinha Pintadinha",
         "data": "2027-01-16",
@@ -51134,7 +51686,7 @@
       "primeira_deteccao": "2026-12-28T22:44:19.324524+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Top 10 da Galinha Pintadinha",
         "data": "2027-01-16",
@@ -51180,7 +51732,7 @@
       "primeira_deteccao": "2026-12-15T10:10:29.431523+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Pinóquio, O Menino dos Sonhos",
         "data": "2027-01-16",
@@ -51364,7 +51916,7 @@
       "primeira_deteccao": "2026-12-28T22:44:19.324524+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Sábado Musical, com Batuca Jardim - Especial Carnaval!",
         "data": "2027-01-16",
@@ -51410,7 +51962,7 @@
       "primeira_deteccao": "2026-12-23T19:09:41.385797+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Kysha e Mine, Lance de Escola - Especial de Verão",
         "data": "2027-01-17",
@@ -51456,7 +52008,7 @@
       "primeira_deteccao": "2026-12-11T05:59:00.490302+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Os Sonhos de Tom e Théo",
         "data": "2027-01-17",
@@ -51502,7 +52054,7 @@
       "primeira_deteccao": "2026-12-15T10:10:29.431523+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Pinóquio, O Menino dos Sonhos",
         "data": "2027-01-17",
@@ -51548,7 +52100,7 @@
       "primeira_deteccao": "2026-12-11T05:59:00.490302+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Imersão Minecraft",
         "data": "2027-01-17",
@@ -51594,7 +52146,7 @@
       "primeira_deteccao": "2026-12-23T19:09:41.385797+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Top 10 da Galinha Pintadinha",
         "data": "2027-01-17",
@@ -51640,7 +52192,7 @@
       "primeira_deteccao": "2026-12-30T23:33:24.397149+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Os Três Porquinhos",
         "data": "2027-01-20",
@@ -51686,7 +52238,7 @@
       "primeira_deteccao": "2026-12-15T10:10:29.431523+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Toy Story - O Show",
         "data": "2027-01-20",
@@ -51732,7 +52284,7 @@
       "primeira_deteccao": "2026-12-21T21:10:20.402211+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Brincando com Bento e Totó - Especial de Carnaval",
         "data": "2027-01-20",
@@ -51778,7 +52330,7 @@
       "primeira_deteccao": "2026-12-21T21:10:20.402211+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Brincando com Bento e Totó - Especial de Carnaval",
         "data": "2027-01-20",
@@ -51824,7 +52376,7 @@
       "primeira_deteccao": "2026-12-21T21:10:20.402211+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Escola de Magia Ciclo 1",
         "data": "2027-01-22",
@@ -51870,7 +52422,7 @@
       "primeira_deteccao": "2026-11-24T00:04:19.593567+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Trilhas Épicas De Game Of Thrones E Senhor Dos Anéis",
         "data": "2027-01-23",
@@ -51916,7 +52468,7 @@
       "primeira_deteccao": "2026-12-23T19:09:41.385797+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Sábado Musical, com Papa Vento - Como Nasceu a Noite",
         "data": "2027-01-23",
@@ -52008,7 +52560,7 @@
       "primeira_deteccao": "2026-12-11T05:59:00.490302+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Os Sonhos de Tom e Théo",
         "data": "2027-01-23",
@@ -52054,7 +52606,7 @@
       "primeira_deteccao": "2026-12-15T10:10:29.431523+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Pinóquio, O Menino dos Sonhos",
         "data": "2027-01-23",
@@ -52100,7 +52652,7 @@
       "primeira_deteccao": "2026-12-11T05:59:00.490302+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Os Sonhos de Tom e Théo",
         "data": "2027-01-24",
@@ -52146,7 +52698,7 @@
       "primeira_deteccao": "2026-12-15T10:10:29.431523+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Pinóquio, O Menino dos Sonhos",
         "data": "2027-01-24",
@@ -52192,7 +52744,7 @@
       "primeira_deteccao": "2026-12-11T05:59:00.490302+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Colônia de Férias Universo Mágico",
         "data": "2027-01-25",
@@ -52238,7 +52790,7 @@
       "primeira_deteccao": "2026-12-23T19:09:41.385797+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Brincando com Bento e Totó - Especial de Carnaval",
         "data": "2027-01-30",
@@ -52284,7 +52836,7 @@
       "primeira_deteccao": "2026-12-15T10:10:29.431523+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Pinóquio, O Menino dos Sonhos",
         "data": "2027-01-30",
@@ -52330,7 +52882,7 @@
       "primeira_deteccao": "2026-12-11T05:59:00.490302+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Os Sonhos de Tom e Théo",
         "data": "2027-01-30",
@@ -52422,7 +52974,7 @@
       "primeira_deteccao": "2026-11-24T00:04:19.593567+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Evy, Baddie, Vai! Tour",
         "data": "2027-01-30",
@@ -52468,7 +53020,7 @@
       "primeira_deteccao": "2026-12-15T10:10:29.431523+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Pinóquio, O Menino dos Sonhos",
         "data": "2027-01-31",
@@ -52514,7 +53066,7 @@
       "primeira_deteccao": "2026-12-23T19:09:41.385797+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Brincando com Bento e Totó - Especial de Carnaval",
         "data": "2027-01-31",
@@ -52560,7 +53112,7 @@
       "primeira_deteccao": "2026-12-11T05:59:00.490302+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Os Sonhos de Tom e Théo",
         "data": "2027-01-31",
@@ -52606,7 +53158,7 @@
       "primeira_deteccao": "2026-11-24T00:04:19.593567+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Show da Jessica em: Meu Mundo",
         "data": "2027-03-13",
@@ -52652,7 +53204,7 @@
       "primeira_deteccao": "2026-12-11T05:59:00.490302+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Le Canton - Arraiá + Pernoite",
         "data": "2027-05-05",
@@ -52735,7 +53287,7 @@
       "primeira_deteccao": "2026-11-03T18:27:31.851599+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "Ateliê Aberto — CCBB Educativo",
         "data": null,
@@ -52775,7 +53327,7 @@
       "primeira_deteccao": "2026-11-03T18:27:31.851599+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "PEQUENOS EXPLORADORES — CCBB Educativo",
         "data": null,
@@ -52815,7 +53367,7 @@
       "primeira_deteccao": "2026-11-03T18:27:31.851599+00:00",
       "status_editorial": "aguardando_aprovacao",
       "lote_origem": null,
-      "ultima_deteccao": "2026-12-31T19:59:24.395097+00:00",
+      "ultima_deteccao": "2027-01-01T20:05:47.712574+00:00",
       "observacao_atual": {
         "nome": "LABORATÓRIO DE MÚSICA — CCBB Educativo",
         "data": null,
@@ -52835,5 +53387,5 @@
       "expirado": false
     }
   ],
-  "atualizado_em": "2026-12-31T19:59:24.395097+00:00"
+  "atualizado_em": "2027-01-01T20:05:47.712574+00:00"
 }
