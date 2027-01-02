@@ -1,8 +1,8 @@
-# Coleta recorrente — 2027-01-01T20:05:47.712574+00:00
+# Coleta recorrente — 2027-01-02T18:35:20.238398+00:00
 
 Nenhum evento publicado. Lote R2 preservado.
 
-{'novos': 12, 'reencontrados': 64, 'duplicatas_na_coleta': 0, 'expirados_novos': 11, 'total': 1180, 'preservados': 1168, 'pendentes_aprovacao': 88, 'expirados_total': 1092}
+{'novos': 5, 'reencontrados': 71, 'duplicatas_na_coleta': 0, 'expirados_novos': 5, 'total': 1185, 'preservados': 1180, 'pendentes_aprovacao': 88, 'expirados_total': 1097}
 
 | Fonte | Páginas legíveis | Extraídos | Falhas | Estado |
 |---|---:|---:|---:|---|
